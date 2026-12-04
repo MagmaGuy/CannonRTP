@@ -54,7 +54,7 @@ public class DefaultConfig extends ConfigurationFile {
                         "The first model found on the server will be used.",
                         "If none are found, particles are used instead."),
                 fileConfiguration, "runtime.cannonModelPriority",
-                List.of("cannonrtp_premium", "cannonrtp")));
+                List.of("cannonrtp_free_christmas", "cannonrtp_premium", "cannonrtp")));
         spigotResourceId = ConfigurationEngine.setString(
                 List.of("Spigot resource ID used by the version checker. Leave blank to disable."),
                 fileConfiguration, "runtime.spigotResourceId", "");
