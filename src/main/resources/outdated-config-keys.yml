@@ -9,3 +9,13 @@ messages.yml:
   - files: [messages.yml]
     removeKey: statusLabels.invalid
     shippedValues: [Invalid]
+
+# 1.2.12 puts the Christmas cannon model first in the default model priority.
+# Every public release from 1.0.0 to 1.2.11 shipped [cannonrtp_premium, cannonrtp].
+# A config.yml that still holds exactly that list gets the new default; any
+# edited list (other order, entries added or removed) stays as it is.
+config.yml:
+  - files: [config.yml]
+    replaceKey: runtime.cannonModelPriority
+    shippedValues: [[cannonrtp_premium, cannonrtp]]
+    newValue: [cannonrtp_free_christmas, cannonrtp_premium, cannonrtp]
